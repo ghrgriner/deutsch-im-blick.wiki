@@ -1,0 +1,13 @@
+We include fields with three verb forms and plural parts of nouns. However, we only include these
+forms when presented in the textbook or grammar. The remainder of this page discusses some
+considerations.
+
+Users may want to create their own versions of these fields (which we will refer to collectively as USER_DE2 for simplicity). Users may find it helpful to automatically extract the verb and plural forms from the German Wiktionary file export. We have written a Python package called `wikwork` (available on PyPI) that may be helpful for this. However, users will probably still need to review or think about the results. For example, 'Geschichte' ('history' in the sense of the school subject) wouldn't need a plural, but the Wiktionary page for 'Geschichte' will have a plural form because it also means 'story'.
+
+As an aside, we do understand that it might be confusing to a learner to have to memorize the past tense and present participle before learning how to use these forms which are covered in later chapters. However, we still think it's best to just have these forms on the card in the beginning. One can then choose to either memorize them from the start or go back and learn them when the topic is presented. A third alternative would be just to make cards that specifically practice these forms, especially for the present perfect which will be used more often when speaking and also especially (for English speakers) for past perfect verbs where the helper verb is 'sein' since these are generally the exception and also are not cognate with the English helper verb.
+
+Masculine weak nouns should also be indicated as such in USER_DE2. Here, the list from the relevant Grimm Grammar page is sufficient. Again, separate notes that just practice the plural or accusative / dative / etc. form of such nouns may be helpful (along with some non-weak nouns mixed in to keep the user on their toes).
+
+Also, note that for more advanced learners, we think it's sufficient to just use 'wk' (weak) or 'sg' (strong) as a reminder rather than typing out all three forms. Of course, there are occasionally new verbs for which we make an exception. However, since the prefixes 'durch', 'um', 'unter', 'über', 'wider', and 'wieder' can be separable or inseparable, we always have at least one form to indicate this.
+
+Finally, of course, making a USER_DE2 as described above may be something that AI will do an adequate job of. 

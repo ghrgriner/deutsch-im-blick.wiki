@@ -1,3 +1,6 @@
+[These results are currently slightly out of date. There was a 28Aug2026 commit that notes for 'Carnival', the page
+exists but has no translation table. This removes it from the percentage denominators.]
+
 ### Availability of matching or partially-matching sense in English-language Wiktionary for Deutsch im Blick core vocabulary (n=2354)
 
 Notes flagged as non-core vocabulary (n=15) are excluded from the table and the counts in the header above.

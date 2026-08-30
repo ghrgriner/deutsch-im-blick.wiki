@@ -6,8 +6,6 @@ under construction ...
 
 # Limitations
 
-* We skipped some of the more difficult languages when extracting translations. That is, we skipped languages like Serbian and Croatian where the line with the translation has the leading text ':* Cyrillic:' or ':* Latin'. These strings may not be sufficient to identify the language. We might have missed a few other important languages, as there are [over 8200 languages](https://en.wiktionary.org/wiki/Wiktionary:List_of_languages) that can be used for level-two headings in Wiktionary, and we only report on ~300.
-
 * We provide programs that extract the translations themselves, but we don't transclude the wikitext. It seems likely that only a small number of templates are used for the majority of translation entries and so it may possible to write a simple parser by hand. There are also parsers written by others that state they can do this. See, for example, [Wiktextract](http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.140.pdf).
 
 # Future work

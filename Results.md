@@ -53,8 +53,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | tr | Turkish | 1674 | 76.0 |
 | ko | Korean | 1666 | 75.6 |
 | hy | Armenian | 1561 | 70.9 |
-| be | Belarusian | 1517 | 68.9 |
 | he | Hebrew | 1517 | 68.9 |
+| be | Belarusian | 1517 | 68.9 |
 | la | Latin | 1515 | 68.8 |
 | vi | Vietnamese | 1508 | 68.5 |
 | mk | Macedonian | 1505 | 68.3 |
@@ -84,8 +84,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | yi | Yiddish | 1109 | 50.3 |
 | tl | Tagalog | 1107 | 50.2 |
 | kk | Kazakh | 1088 | 49.4 |
-| grc | Ancient Greek | 1043 | 47.3 |
 | lo | Lao | 1043 | 47.3 |
+| grc | Ancient Greek | 1043 | 47.3 |
 | my | Burmese | 1035 | 47.0 |
 | uz | Uzbek | 1035 | 47.0 |
 | tg | Tajik | 1018 | 46.2 |
@@ -99,8 +99,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | oc | Occitan | 939 | 42.6 |
 | fo | Faroese | 881 | 40.0 |
 | ast | Asturian | 869 | 39.4 |
-| tk | Turkmen | 865 | 39.3 |
 | ta | Tamil | 865 | 39.3 |
+| tk | Turkmen | 865 | 39.3 |
 | eu | Basque | 851 | 38.6 |
 | ang | Old English | 839 | 38.1 |
 | te | Telugu | 836 | 37.9 |
@@ -118,8 +118,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | ckb | Central Kurdish | 703 | 31.9 |
 | ml | Malayalam | 700 | 31.8 |
 | dsb | Lower Sorbian | 695 | 31.5 |
-| mr | Marathi | 659 | 29.9 |
 | lb | Luxembourgish | 659 | 29.9 |
+| mr | Marathi | 659 | 29.9 |
 | tt | Tatar | 652 | 29.6 |
 | izh | Ingrian | 644 | 29.2 |
 | ota | Ottoman Turkish | 644 | 29.2 |
@@ -151,8 +151,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | zza | Zazaki | 472 | 21.4 |
 | ce | Chechen | 472 | 21.4 |
 | se | Northern Sami | 459 | 20.8 |
-| got | Gothic | 451 | 20.5 |
 | ne | Nepali | 451 | 20.5 |
+| got | Gothic | 451 | 20.5 |
 | kn | Kannada | 445 | 20.2 |
 | hsb | Upper Sorbian | 444 | 20.2 |
 | rsk | Pannonian Rusyn | 438 | 19.9 |
@@ -173,17 +173,17 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | ary | Moroccan Arabic | 361 | 16.4 |
 | ltg | Latgalian | 355 | 16.1 |
 | wuu | Wu | 348 | 15.8 |
-| aii | Assyrian Neo-Aramaic | 343 | 15.6 |
 | prs | Persian: Dari | 343 | 15.6 |
+| aii | Assyrian Neo-Aramaic | 343 | 15.6 |
 | om | Oromo | 340 | 15.4 |
 | os | Ossetian | 336 | 15.3 |
 | enm | Middle English | 329 | 14.9 |
 | yo | Yoruba | 327 | 14.8 |
 | ti | Tigrinya | 325 | 14.8 |
 | cu_Cyrs | Old Church Slavonic: Cyrillic | 323 | 14.7 |
+| mn_Mong | Mongolian: Mongolian script | 322 | 14.6 |
 | ab | Abkhaz | 322 | 14.6 |
 | cv | Chuvash | 322 | 14.6 |
-| mn_Mong | Mongolian: Mongolian script | 322 | 14.6 |
 | bcl | Central Bikol | 320 | 14.5 |
 | an | Aragonese | 319 | 14.5 |
 | mn | Mongolian | 318 | 14.4 |
@@ -199,21 +199,21 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | cdo | Eastern Min | 296 | 13.4 |
 | tpi | Tok Pisin | 292 | 13.3 |
 | nap | Neapolitan | 286 | 13.0 |
-| xal | Kalmyk | 284 | 12.9 |
 | ny | Chichewa | 284 | 12.9 |
-| lmo | Lombard | 281 | 12.8 |
+| xal | Kalmyk | 284 | 12.9 |
 | tyv | Tuvan | 281 | 12.8 |
+| lmo | Lombard | 281 | 12.8 |
 | pam | Kapampangan | 278 | 12.6 |
 | ajp | South Levantine Arabic | 278 | 12.6 |
-| srn | Sranan Tongo | 276 | 12.5 |
 | zdj | Ngazidja Comorian | 276 | 12.5 |
+| srn | Sranan Tongo | 276 | 12.5 |
 | lad | Ladino | 272 | 12.3 |
 | ha | Hausa | 270 | 12.3 |
 | csb | Kashubian | 269 | 12.2 |
 | tet | Tetum | 259 | 11.8 |
 | mg | Malagasy | 259 | 11.8 |
-| sm | Samoan | 254 | 11.5 |
 | udm | Udmurt | 254 | 11.5 |
+| sm | Samoan | 254 | 11.5 |
 | myv | Erzya | 249 | 11.3 |
 | khb | Lü | 248 | 11.3 |
 | gsw | Alemannic German | 244 | 11.1 |
@@ -223,10 +223,10 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | egy | Egyptian | 241 | 10.9 |
 | to | Tongan | 234 | 10.6 |
 | bua | Buryat | 234 | 10.6 |
-| av | Avar | 229 | 10.4 |
 | mfe | Mauritian Creole | 229 | 10.4 |
-| bho | Bhojpuri | 224 | 10.2 |
+| av | Avar | 229 | 10.4 |
 | pms | Piedmontese | 224 | 10.2 |
+| bho | Bhojpuri | 224 | 10.2 |
 | wo | Wolof | 224 | 10.2 |
 | co | Corsican | 223 | 10.1 |
 | st | Sotho | 219 | 9.9 |
@@ -234,8 +234,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | inh | Ingush | 216 | 9.8 |
 | pap | Papiamentu | 214 | 9.7 |
 | ilo | Ilocano | 212 | 9.6 |
-| dv | Dhivehi | 210 | 9.5 |
 | orv | Old East Slavic | 210 | 9.5 |
+| dv | Dhivehi | 210 | 9.5 |
 | lij | Ligurian | 209 | 9.5 |
 | lld | Ladin | 203 | 9.2 |
 | liv | Livonian | 202 | 9.2 |
@@ -247,9 +247,9 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | evn | Evenki | 196 | 8.9 |
 | shn | Shan | 195 | 8.9 |
 | unm | Unami | 195 | 8.9 |
+| ccc | Chamicuro | 194 | 8.8 |
 | ady | West Circassian | 194 | 8.8 |
 | nds-de | Low German: German Low German | 194 | 8.8 |
-| ccc | Chamicuro | 194 | 8.8 |
 | kea | Kabuverdianu | 192 | 8.7 |
 | hil | Hiligaynon | 192 | 8.7 |
 | non | Old Norse | 190 | 8.6 |
@@ -264,8 +264,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | gld | Nanai | 180 | 8.2 |
 | rap | Rapa Nui | 179 | 8.1 |
 | rgn | Romagnol | 177 | 8.0 |
-| frr | North Frisian | 177 | 8.0 |
 | nds | Low German | 177 | 8.0 |
+| frr | North Frisian | 177 | 8.0 |
 | kix | Khiamniungan Naga | 176 | 8.0 |
 | ovd | Elfdalian | 172 | 7.8 |
 | pdc | Pennsylvania German | 170 | 7.7 |
@@ -273,8 +273,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | sh | Serbo-Croatian | 168 | 7.6 |
 | syl | Sylheti | 168 | 7.6 |
 | ain | Ainu | 167 | 7.6 |
-| ist | Istriot | 165 | 7.5 |
 | lez | Lezgi | 165 | 7.5 |
+| ist | Istriot | 165 | 7.5 |
 | war | Waray-Waray | 164 | 7.4 |
 | jje | Jeju | 163 | 7.4 |
 | ks | Kashmiri | 159 | 7.2 |
@@ -285,18 +285,18 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | mdf | Moksha | 155 | 7.0 |
 | mhr | Eastern Mari | 154 | 7.0 |
 | cop | Coptic | 154 | 7.0 |
-| ty | Tahitian | 152 | 6.9 |
 | tsg | Tausug | 152 | 6.9 |
+| ty | Tahitian | 152 | 6.9 |
 | fro | Old French | 151 | 6.9 |
 | zea | Zealandic | 151 | 6.9 |
 | yua | Yucatec Maya | 150 | 6.8 |
 | lou | Louisiana Creole | 148 | 6.7 |
 | kjh | Khakas | 147 | 6.7 |
 | szl | Silesian | 146 | 6.6 |
-| dz | Dzongkha | 145 | 6.6 |
 | ig | Igbo | 145 | 6.6 |
-| pa_Guru | Punjabi: Gurmukhi | 145 | 6.6 |
 | twf | Taos | 145 | 6.6 |
+| pa_Guru | Punjabi: Gurmukhi | 145 | 6.6 |
+| dz | Dzongkha | 145 | 6.6 |
 | kxd | Brunei Malay | 144 | 6.5 |
 | krc | Karachay-Balkar | 144 | 6.5 |
 | krl | Karelian | 141 | 6.4 |
@@ -309,21 +309,21 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | xmf | Mingrelian | 134 | 6.1 |
 | eve | Even | 134 | 6.1 |
 | syc | Classical Syriac | 134 | 6.1 |
-| kaw | Old Javanese | 131 | 5.9 |
 | apw | Western Apache | 131 | 5.9 |
-| ay | Aymara | 130 | 5.9 |
+| kaw | Old Javanese | 131 | 5.9 |
 | ext | Extremaduran | 130 | 5.9 |
+| ay | Aymara | 130 | 5.9 |
 | vro | Võro | 129 | 5.9 |
-| cjs | Shor | 128 | 5.8 |
 | bni | Bangi | 128 | 5.8 |
 | nci | Classical Nahuatl | 128 | 5.8 |
+| cjs | Shor | 128 | 5.8 |
+| gag | Gagauz | 124 | 5.6 |
 | lkt | Lakota | 124 | 5.6 |
 | ak | Akan | 124 | 5.6 |
-| gag | Gagauz | 124 | 5.6 |
 | smn | Inari Sami | 123 | 5.6 |
 | mns-nor | Northern Mansi | 122 | 5.5 |
-| kg | Kongo | 121 | 5.5 |
 | ki | Kikuyu | 121 | 5.5 |
+| kg | Kongo | 121 | 5.5 |
 | koi | Komi-Permyak | 120 | 5.4 |
 | sat | Santali | 120 | 5.4 |
 | clt | Lutuv | 120 | 5.4 |
@@ -333,42 +333,42 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | mdh | Maguindanao | 115 | 5.2 |
 | gan | Gan | 115 | 5.2 |
 | pox | Polabian | 114 | 5.2 |
-| hsn | Xiang | 113 | 5.1 |
-| cjy | Jin | 113 | 5.1 |
 | akl | Aklanon | 113 | 5.1 |
+| cjy | Jin | 113 | 5.1 |
+| hsn | Xiang | 113 | 5.1 |
 | win | Winnebago | 111 | 5.0 |
-| apc | North Levantine Arabic | 110 | 5.0 |
 | bal | Baluchi | 110 | 5.0 |
+| apc | North Levantine Arabic | 110 | 5.0 |
 | mnp | Northern Min | 107 | 4.9 |
-| gur | Farefare | 106 | 4.8 |
 | tab | Tabasaran | 106 | 4.8 |
 | bar | Bavarian | 106 | 4.8 |
-| lg | Luganda | 105 | 4.8 |
+| gur | Farefare | 106 | 4.8 |
 | rcf | Réunion Creole French | 105 | 4.8 |
-| vep | Veps | 103 | 4.7 |
+| lg | Luganda | 105 | 4.8 |
 | kbd | East Circassian | 103 | 4.7 |
+| vep | Veps | 103 | 4.7 |
 | aa | Afar | 102 | 4.6 |
-| dtp | Central Dusun | 102 | 4.6 |
 | gun | Mbya Guarani | 102 | 4.6 |
+| dtp | Central Dusun | 102 | 4.6 |
 | tzm | Central Atlas Tamazight | 101 | 4.6 |
 | lzz | Laz | 101 | 4.6 |
-| msk | Mansaka | 100 | 4.5 |
-| sma | Southern Sami | 100 | 4.5 |
-| roa-tar | Tarantino | 100 | 4.5 |
 | tpw | Old Tupi | 100 | 4.5 |
-| dlg | Dolgan | 99 | 4.5 |
-| xcl | Old Armenian | 99 | 4.5 |
+| msk | Mansaka | 100 | 4.5 |
+| roa-tar | Tarantino | 100 | 4.5 |
+| sma | Southern Sami | 100 | 4.5 |
 | tum | Tumbuka | 99 | 4.5 |
+| xcl | Old Armenian | 99 | 4.5 |
+| dlg | Dolgan | 99 | 4.5 |
 | lus | Mizo | 98 | 4.4 |
-| ttj | Tooro | 98 | 4.4 |
 | ryu | Okinawan | 98 | 4.4 |
-| kab | Kabyle | 97 | 4.4 |
+| ttj | Tooro | 98 | 4.4 |
 | rhg | Rohingya | 97 | 4.4 |
+| kab | Kabyle | 97 | 4.4 |
 | pi | Pali | 97 | 4.4 |
 | egl | Emilian | 96 | 4.4 |
-| wal | Wolaytta | 95 | 4.3 |
 | sva | Svan | 95 | 4.3 |
 | akk | Akkadian | 95 | 4.3 |
+| wal | Wolaytta | 95 | 4.3 |
 | kpv | Komi-Zyrian | 93 | 4.2 |
 | cu_Glag | Old Church Slavonic: Glagolitic | 92 | 4.2 |
 | mh | Marshallese | 91 | 4.1 |
@@ -378,51 +378,52 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | yag | Yámana | 89 | 4.0 |
 | mzn | Mazanderani | 89 | 4.0 |
 | vot | Votic | 88 | 4.0 |
+| tyz | Tày | 87 | 3.9 |
 | swb | Maore Comorian | 87 | 3.9 |
 | osx | Old Saxon | 87 | 3.9 |
-| tyz | Tày | 87 | 3.9 |
-| luy | Luhya | 86 | 3.9 |
 | bi | Bislama | 86 | 3.9 |
-| ttt | Tat | 85 | 3.9 |
+| luy | Luhya | 86 | 3.9 |
 | nmn | ǃXóõ | 85 | 3.9 |
+| ttt | Tat | 85 | 3.9 |
 | udi | Udi | 84 | 3.8 |
 | cho | Choctaw | 83 | 3.8 |
-| sid | Sidamo | 82 | 3.7 |
 | rw | Rwanda-Rundi | 82 | 3.7 |
+| sid | Sidamo | 82 | 3.7 |
 | ban | Balinese | 81 | 3.7 |
 | mnw | Mon | 80 | 3.6 |
+| njo-jgl | Chungli Ao | 80 | 3.6 |
 | min | Minangkabau | 80 | 3.6 |
 | sn | Shona | 79 | 3.6 |
+| arc_Syrc | Aramaic: Syriac | 77 | 3.5 |
 | gez | Ge'ez | 77 | 3.5 |
 | nod | Northern Thai | 77 | 3.5 |
-| arc_Syrc | Aramaic: Syriac | 77 | 3.5 |
-| csm | Central Sierra Miwok | 75 | 3.4 |
 | sc-sro | Sardinian: Campidanese | 75 | 3.4 |
 | mel | Central Melanau | 75 | 3.4 |
-| frp | Franco-Provençal | 74 | 3.4 |
+| csm | Central Sierra Miwok | 75 | 3.4 |
 | ruq | Megleno-Romanian | 74 | 3.4 |
+| frp | Franco-Provençal | 74 | 3.4 |
 | niv | Nivkh | 73 | 3.3 |
 | ik | Inupiaq | 73 | 3.3 |
-| prg | Old Prussian | 73 | 3.3 |
 | sgs | Samogitian | 73 | 3.3 |
-| nds-nl | Low German: Dutch Low Saxon | 72 | 3.3 |
-| pag | Pangasinan | 72 | 3.3 |
+| prg | Old Prussian | 73 | 3.3 |
 | otk | Old Turkic | 72 | 3.3 |
+| nds-nl | Low German: Dutch Low Saxon | 72 | 3.3 |
 | pa_Aran | Punjabi: Shahmukhi | 72 | 3.3 |
+| pag | Pangasinan | 72 | 3.3 |
 | sc-src | Sardinian: Logudorese | 71 | 3.2 |
 | arc_Hebr | Aramaic: Hebrew script | 70 | 3.2 |
-| shi | Tashelhit | 70 | 3.2 |
 | ill | Iranun | 70 | 3.2 |
+| shi | Tashelhit | 70 | 3.2 |
 | cu | Old Church Slavonic | 69 | 3.1 |
+| nog | Nogai | 68 | 3.1 |
 | lut | Lushootseed | 68 | 3.1 |
 | ms_Arab | Malay: Jawi | 68 | 3.1 |
-| nog | Nogai | 68 | 3.1 |
 | xag | Aghwan | 66 | 3.0 |
 | chy | Cheyenne | 66 | 3.0 |
 | kaa | Karakalpak | 65 | 3.0 |
-| sip | Sikkimese | 64 | 2.9 |
-| ale | Aleut | 64 | 2.9 |
 | pjt | Pitjantjatjara | 64 | 2.9 |
+| ale | Aleut | 64 | 2.9 |
+| sip | Sikkimese | 64 | 2.9 |
 | ngh | Nǀuu | 64 | 2.9 |
 | akz | Alabama | 63 | 2.9 |
 | mrj | Western Mari | 62 | 2.8 |
@@ -430,17 +431,17 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | kok | Konkani | 59 | 2.7 |
 | arn | Mapudungun | 59 | 2.7 |
 | tft | Ternate | 58 | 2.6 |
-| frm | Middle French | 56 | 2.5 |
 | atv | Northern Altai | 56 | 2.5 |
-| goh | Old High German | 55 | 2.5 |
-| lbe | Lak | 55 | 2.5 |
+| frm | Middle French | 56 | 2.5 |
 | fa-cls | Persian: Classical Persian | 55 | 2.5 |
+| lbe | Lak | 55 | 2.5 |
+| goh | Old High German | 55 | 2.5 |
 | cr | Cree | 54 | 2.5 |
 | jam | Jamaican Creole | 52 | 2.4 |
 | ms_Latn | Malay: Rumi | 50 | 2.3 |
+| tn | Tswana | 50 | 2.3 |
 | iba | Iban | 50 | 2.3 |
 | bdr | West Coast Bajau | 50 | 2.3 |
-| tn | Tswana | 50 | 2.3 |
 | gcf | Antillean Creole | 49 | 2.2 |
 | bbl | Bats | 48 | 2.2 |
 | roa-opt | Old Galician-Portuguese | 48 | 2.2 |
@@ -459,8 +460,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 | pon | Pohnpeian | 36 | 1.6 |
 | vls | West Flemish | 36 | 1.6 |
 | sdh | Southern Kurdish | 34 | 1.5 |
-| zlw-ocs | Old Czech | 32 | 1.5 |
 | new | Newar | 32 | 1.5 |
+| zlw-ocs | Old Czech | 32 | 1.5 |
 | aht | Ahtna | 29 | 1.3 |
 | mer | Meru | 29 | 1.3 |
 | kam | Kamba | 28 | 1.3 |

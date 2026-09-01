@@ -9,7 +9,8 @@ we provide documentation here.
 | deck | [dib_deck.txt, dib_deck_fields.txt](#deckdib_decktxt-and-deckdib_deck_fieldstxt) | Vocabulary presented in _Deutsch im Blick_ textbooks and _Grimm Grammar_ grammar. Variable names are not in the first row of `dib_deck.txt` but are given as the only row of `dib_deck_fields.txt` |
 | deck | [dib_enwk_xref.txt](#deckdib_enwk_xreftxt) | Information linking records in `dib_deck.txt` to the relevant sections of the translation table in the English-language Wiktionary. | 
 | deck | [enwk_pages.txt](#deckenwk_pagestxt) | Page name, revision, and timestamp for pages in `dib_enwk_xref.txt` | 
-| intermediate | [en_all_trans.txt](#intermediateen_all_transtxt) | Translation table entries for all Wiktionary pages with English-language entries |
+| intermediate | [en_long_trans.txt](#intermediateen_long_transtxt) | Translation table entries for all Wiktionary pages with English-language entries for all languages. The translations are in 'long' format. |
+| intermediate | [en_sel_wide_trans.txt](#intermediateen_sel_wide_transtxt) | Translation table entries for all Wiktionary pages with English-language entries for selected languages. The translations are in 'wide' format. |
 | translations | [tr_avail_by_note_dib.txt](#translationstr_avail_by_note_dibtxt) | One record per note with Y/N indicator for each language whether a translation is available | 
 | intermediate | [tr_lang_sense_dib.txt](#intermediatetr_lang_sense_dibtxt) | The same records and fields as `tr_avail_by_note_dib.txt` but also with translation, the line containing the `transtop` template, and a count of the number of languages with a translation. | 
 | translations | [tr_stats_dib.txt](#translationstr_stats_dibtxt) | One record per language with percentage of translations completed (limited to core vocabulary) |
@@ -82,7 +83,7 @@ The following strings are used if no relevant page / entry is found:
 
 # deck/dib_enwk_xref.txt
 
-This provides a link to the relevant translation table(s) in the English-language Wiktionary. The current source (as of August 2026) for this data is the August 2026 Mediawiki dump file (of 'current' contents). The LICENSE.txt file will have current information if this changes. Note that here we use the term 'dump file' but Mediawiki file exports can also be used. In fact, the dump files are deprecated, but there is an open bug with the new files.
+This provides a link to the relevant translation table(s) in the English-language Wiktionary. The current source (as of July 2026) for this data is the July 2026 Mediawiki dump file (of 'current' contents). The LICENSE.txt file will have current information if this changes. Note that here we use the term 'dump file' but Mediawiki file exports can also be used. In fact, the dump files are deprecated, but there is an open bug with the new files.
 
 This is a cross-reference table between `dib_deck.txt` and an identifier for a matching or partially matching translation in Wiktionary. In that sense, it's similar to the ENWK_DEF field on `DiB.txt` and in fact this file is simply the same information in a more user-friendly format with a few additional fields provided for traceability.  DiB/GG notes for which no such (partial) match exists do not have a record in this table. (These notes without a match are the notes where `dib_deck.enwk_def` starts with an underscore.) The fields are:
 
@@ -110,36 +111,30 @@ This contains the revision and timestamp for the pages used in `dib_enwk_xref.tx
 
 * **timestamp**: This timestamp is also given by Wiktionary and is also extracted from the dump file with the pages.
 
-# intermediate/en_all_pages.txt
+# intermediate/en_long_pages.txt
 
 This is the same file structure as `deck/enwk_pages.txt`. It has records for all pages in the dump file with English-language entries.
 
-# intermediate/en_all_trans.txt
+# intermediate/en_long_trans.txt
 
-This has translation table entries for all pages with English-language entries in the dump file.
+See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_long_transtxt).
 
-* **page**: page name
+# intermediate/en_sel_wide_trans.txt
 
-* **h3**: level three heading
-
-* **h4**: level four heading
-
-* **trans_header**: the line in the wikitext with the header of the translation table. In particular, it's any line that starts with `{{trans-top`.
-
-* **tr_enwk_[lang]**: the final 300+ fields are one per language with the data from the translation table extracted. For each line in a translation table, we search for selected strings that are (should be) used to identify each language. See src/all_languages.py for the list. The remainder of the line after the match is contained in this field. Leading / trailing whitespace is stripped and any tabs are converted to spaces.
+See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_sel_wide_transtxt).
 
 # translations/tr_avail_by_note_dib.txt
 
-This uses `enwk_def` in `dib_deck` to select matching records from `intermediate/en_all_trans.txt`. Then, 
-for every language (in `intermediate/en_all_trans.txt`) a Y/N indicator is created to indicate
+This uses `enwk_def` in `dib_deck` to select matching records from `intermediate/en_sel_wide_trans.txt`. Then, 
+for every language (in `intermediate/en_sel_wide_trans.txt`) a Y/N indicator is created to indicate
 whether the translation exists. Note that generally translation information is taken from
-`intermediate/en_all_trans.txt` which might be more recent than values with the same name in
+`intermediate/en_sel_wide_trans.txt` which might be more recent than values with the same name in
 `deck/dib_enwk_xref.txt`.
 
 Note that we could also have selected senses by using records with `dib_enwk_xref.keep` in
 ('y','yp','plural'). In that table there might be different `keep` values of different values
 of `seq_in_param1` and so we would obtain a slightly different answer because we could now
-merge to `en_all_trans` using `seq_in_param1` (in addition to `page` and `tt_param1`). However,
+merge to the translation table using `seq_in_param1` (in addition to `page` and `tt_param1`). However,
 note that the vast majority of records have `seq_in_param1 == 1`.
 
 * **word_id** - `dib_deck.word_id` 
@@ -148,17 +143,17 @@ note that the vast majority of records have `seq_in_param1 == 1`.
 
 * **page** -  page (first token) extracted from token(s) of `dib_deck.enwk_def`
 
-* **enwk_part_of_speech** - `en_all_trans.enwk_part_of_speech`
+* **enwk_part_of_speech** - `en_sel_wide_trans.enwk_part_of_speech`
 
 * **tt_param1** - the first parameter of the `transtop` template (i.e., gloss for a sense) extracted
                   from the token(s) of `dib_deck.enwk_def`
 
-* **seq_in_param1** - `en_all_trans.seq_in_param1`
+* **seq_in_param1** - `en_sel_wide_trans.seq_in_param1`
 
 * **seq_of_ref** - 1 if first '|'-delimited token in `dib_deck.enwk_def`, 2 if second
 
 * **t_[lang]** - This bullet represents about ~300 fields, one for each language. Each field is Y/N,
-                 with 'N' indicating the field in `en_all_trans.txt` is blank or contains `t-needed`
+                 with 'N' indicating the field in `en_sel_wide_trans.txt` is blank or contains `t-needed`
                  for at least one sense in `dib_deck.enwk_def`. 'Y' otherwise.
 
 # intermediate/tr_lang_sense_dib.txt
@@ -178,9 +173,9 @@ The remaining variables are changed as follows:
 
 * **trans_count** - counts the number of languages with a translation for the sense. Note that here we count the presence of a translation different than elsewhere. This counts lines in the translation table that start with '* ' (TBD: change to also count indented languages), contain ':' and are not blank after the first ':' and don't contain 't-needed'.
 
-* **trans_header**: from `en_all_trans.txt`
+* **trans_header**: from `en_sel_wide_trans.txt`
 
-* **translation**: the translation field for the language from `en_all_trans.txt`
+* **translation**: the translation field for the language from `en_sel_wide_trans.txt`
 
 # translations/tr_stats_dib.txt
 

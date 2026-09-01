@@ -3,17 +3,16 @@
 Notes flagged as non-core vocabulary (n=15) are excluded from the table and the counts in the header above.
 This table is essentially reporting the frequency of values in the ENWK_DEF field. See [that field's documentation](File-Structure#enwk_def-details) for further details.
 
-<!--- From stdout of run_trans_stats_dib.py -->
-<!--- Rows: _NOPAGESOP, _NOPAGE, _NOTRANS, _NOSENSESOP, _NOSENSE, [not programmed yet], LINK -->
+<!--- From output/intermediate/tr_attrition_md.txt -->
 | Reason | Frequency | Percent |  
 | :---   | ---: | ---: |
-| No Wiktionary page - phrase is sum-of-parts | 117   | 5.0    |
-| No Wiktionary page - phrase is not sum-of-parts | 6   | 0.3   |
-| Page exists but no translation table [a] |  10   |  0.4   |
-| Translations available but no matching sense and sense is sum-of-parts [b] | 13   |  0.6   |
-| Translations available but no matching sense and sense is not sum-of-parts [b] |  5  |  0.2   |
-| Link to translation table broken [c]        |  0  |  -   |
-| Matching or partially matching sense found  |  2203  |  93.6   |
+| No Wiktionary page - phrase is sum-of-parts | 117 | 5.0 |
+| No Wiktionary page - phrase is not sum-of-parts | 6 | 0.3 |
+| Page exists but no translation table [a] | 10 | 0.4 |
+| Translations available but no matching sense and sense is sum-of-parts [b] | 13 | 0.6 |
+| Translations available but no matching sense and sense is not sum-of-parts [b] | 5 | 0.2 |
+| Matching or partially matching sense expected but none available [c] | 0 | 0.0 |
+| Matching or partially matching sense available [d] | 2203 | 93.6 |
 
 [a] We check for translation tables on synonyms or other word variants as well.
 
@@ -22,6 +21,8 @@ This table is essentially reporting the frequency of values in the ENWK_DEF fiel
 
 [c] This can happen if we assign the links using one monthly dump and then
     check completion on a subsequent dump without fixing any broken links.
+
+[d] These are the list entries included in the translation completion analysis below.
 
 ### Translation completion by language for core vocabulary with matching or partially-matching sense (n=2203)
 

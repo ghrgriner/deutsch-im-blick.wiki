@@ -171,7 +171,7 @@ The remaining variables are changed as follows:
 * **has_trans** - A True/False indicator whether the translation is available. That is, it is the Y/N
                   values from the `t_[lang]` variables, but stored as True/False instead of Y/N.
 
-* **trans_count** - counts the number of languages with a translation for the sense. Note that here we count the presence of a translation different than elsewhere. This counts lines in the translation table that start with '* ' (TBD: change to also count indented languages), contain ':' and are not blank after the first ':' and don't contain 't-needed'.
+* **trans_count** - counts the number of languages with a translation for the sense. That is, within the sense (`page` and `tteseq` combination) we count the records with `has_trans == 'Y'`.
 
 * **trans_header**: from `en_sel_wide_trans.txt`
 

@@ -10,10 +10,12 @@ we provide documentation here.
 | deck | [dib_enwk_xref.txt](#deckdib_enwk_xreftxt) | Information linking records in `dib_deck.txt` to the relevant sections of the translation table in the English-language Wiktionary. | 
 | deck | [enwk_pages.txt](#deckenwk_pagestxt) | Page name, revision, and timestamp for pages in `dib_enwk_xref.txt` | 
 | intermediate | [en_long_trans.txt](#intermediateen_long_transtxt) | Translation table entries for all Wiktionary pages with English-language entries for all languages. The translations are in 'long' format. |
+| intermediate | [en_long_pages.txt](#intermediateen_long_pagestxt) | This is the page, revision, and timestamp for all Wiktionary pages with English-language entries. |
 | intermediate | [en_sel_wide_trans.txt](#intermediateen_sel_wide_transtxt) | Translation table entries for all Wiktionary pages with English-language entries for selected languages. The translations are in 'wide' format. |
 | translations | [tr_avail_by_note_dib.txt](#translationstr_avail_by_note_dibtxt) | One record per note with Y/N indicator for each language whether a translation is available | 
 | intermediate | [tr_lang_sense_dib.txt](#intermediatetr_lang_sense_dibtxt) | The same records and fields as `tr_avail_by_note_dib.txt` but also with translation, the line containing the `transtop` template, and a count of the number of languages with a translation. | 
 | translations | [tr_stats_dib.txt](#translationstr_stats_dibtxt) | One record per language with percentage of translations completed (limited to core vocabulary) |
+| translations | [tr_revisions.txt](#translationstr_revisionstxt) | Revision ids of pages with translation records where `has_trans == 'Y'` |
 
 # deck/dib_deck.txt and deck/dib_deck_fields.txt
 
@@ -119,6 +121,9 @@ This is the same file structure as `deck/enwk_pages.txt`. It has records for all
 
 See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_long_transtxt).
 
+# intermediate/en_long_pages.txt
+See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_long_pagestxt).
+
 # intermediate/en_sel_wide_trans.txt
 
 See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_sel_wide_transtxt).
@@ -195,3 +200,6 @@ records where `NOTE_CLASS = 'C'`.
 * **pct100str**:  num * 100 / denom, rounded to one decimal place
 
 * **pct100**: num * 100 / denom, with no rounding
+
+# translations/tr_revisions.txt
+See documentation in the [repository that performs a similar analysis on the new-GSL](https://github.com/ghrgriner/newgsl-to-enwk/wiki/File-Structure-of-Output-Files#intermediateen_long_pagestxt).
